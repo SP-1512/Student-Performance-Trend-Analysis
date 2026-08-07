@@ -265,6 +265,7 @@ Through this project, we gained practical experience in:
 
 - GitHub: https://github.com/SP-1512
 - LinkedIn: https://www.linkedin.com/in/sriram-pinninti/
+- Portfolio: https://sriram-portfolio-gamma.vercel.app/
 
 ---
 
